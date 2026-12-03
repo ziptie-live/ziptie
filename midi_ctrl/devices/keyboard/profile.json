@@ -1,0 +1,250 @@
+{
+ "id": "keyboard",
+ "name": "Computer keyboard",
+ "source": "keyboard",
+ "banks": [
+  {
+   "suffix": "",
+   "label": "Keys",
+   "channel": 1
+  }
+ ],
+ "grid": [
+  16,
+  1
+ ],
+ "controls": [
+  {
+   "base": "K1",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k1",
+   "key": "1",
+   "cell": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K2",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k2",
+   "key": "2",
+   "cell": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K3",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k3",
+   "key": "3",
+   "cell": [
+    3,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K4",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k4",
+   "key": "4",
+   "cell": [
+    4,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K5",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k5",
+   "key": "5",
+   "cell": [
+    5,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K6",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k6",
+   "key": "6",
+   "cell": [
+    6,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K7",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k7",
+   "key": "7",
+   "cell": [
+    7,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "K8",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "k8",
+   "key": "8",
+   "cell": [
+    8,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KR",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kr",
+   "key": "r",
+   "cell": [
+    9,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KSPACE",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kspace",
+   "key": "space",
+   "cell": [
+    10,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KENTER",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kenter",
+   "key": "enter",
+   "cell": [
+    11,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KLEFT",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kleft",
+   "key": "left",
+   "cell": [
+    12,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KRIGHT",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kright",
+   "key": "right",
+   "cell": [
+    13,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KE",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "ke",
+   "key": "e",
+   "cell": [
+    14,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KB",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kb",
+   "key": "b",
+   "cell": [
+    15,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "base": "KF",
+   "kind": "button",
+   "group": "Keys",
+   "raw": "kf",
+   "key": "f",
+   "cell": [
+    16,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "led": {},
+ "learn": "",
+ "modifier": "",
+ "template_sysex": false,
+ "cues": {
+  "scene": [
+   "K1",
+   "K2",
+   "K3",
+   "K4"
+  ],
+  "effect": [
+   "K5",
+   "K6",
+   "K7",
+   "K8"
+  ]
+ },
+ "device_comp": null,
+ "tips": {
+  "learn": "-",
+  "modifier": "-",
+  "panic": "-"
+ }
+}

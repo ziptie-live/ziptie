@@ -1,0 +1,370 @@
+{
+"MidiExt": [
+-375,
+-425
+],
+"README": [
+-675,
+700
+],
+"auth": [
+-675,
+450
+],
+"build": [
+-675,
+575
+],
+"config": [
+-675,
+-50
+],
+"control": [
+625,
+175
+],
+"control/ctledit": [
+1575,
+0
+],
+"control/ctlprofile": [
+1400,
+0
+],
+"control/device": [
+0,
+0
+],
+"control/leds": [
+175,
+0
+],
+"control/linkmath": [
+875,
+0
+],
+"control/links": [
+350,
+0
+],
+"control/logic": [
+525,
+0
+],
+"control/pagerows": [
+1050,
+0
+],
+"control/pages": [
+700,
+0
+],
+"control/pages_ui": [
+1225,
+0
+],
+"dev_akai_lpd8_mk2": [
+-100,
+175
+],
+"dev_akai_lpd8_mk2/av_map": [
+-400,
+1150
+],
+"dev_akai_lpd8_mk2/led_state": [
+200,
+900
+],
+"dev_akai_lpd8_mk2/lights_map": [
+0,
+0
+],
+"dev_akai_lpd8_mk2/midi": [
+-200,
+900
+],
+"dev_akai_lpd8_mk2/midi_in": [
+-800,
+900
+],
+"dev_akai_lpd8_mk2/midiout": [
+0,
+900
+],
+"dev_akai_lpd8_mk2/names": [
+-600,
+1150
+],
+"dev_akai_lpd8_mk2/page_exec": [
+0,
+0
+],
+"dev_akai_lpd8_mk2/palette": [
+-200,
+1150
+],
+"dev_akai_lpd8_mk2/profile": [
+-800,
+1150
+],
+"dev_akai_lpd8_mk2/rename": [
+-600,
+900
+],
+"dev_apc_mini_mk1": [
+-100,
+325
+],
+"dev_apc_mini_mk1/av_map": [
+-400,
+1150
+],
+"dev_apc_mini_mk1/led_state": [
+200,
+900
+],
+"dev_apc_mini_mk1/lights_map": [
+0,
+0
+],
+"dev_apc_mini_mk1/midi": [
+-200,
+900
+],
+"dev_apc_mini_mk1/midi_in": [
+-800,
+900
+],
+"dev_apc_mini_mk1/midiout": [
+0,
+900
+],
+"dev_apc_mini_mk1/names": [
+-600,
+1150
+],
+"dev_apc_mini_mk1/page_exec": [
+0,
+0
+],
+"dev_apc_mini_mk1/palette": [
+-200,
+1150
+],
+"dev_apc_mini_mk1/profile": [
+-800,
+1150
+],
+"dev_apc_mini_mk1/rename": [
+-600,
+900
+],
+"dev_keyboard": [
+-100,
+500
+],
+"dev_keyboard/av_map": [
+-400,
+1150
+],
+"dev_keyboard/keyboard_in": [
+-800,
+900
+],
+"dev_keyboard/lights_map": [
+-150,
+725
+],
+"dev_keyboard/midi": [
+-350,
+900
+],
+"dev_keyboard/names": [
+-600,
+1150
+],
+"dev_keyboard/page_exec": [
+-350,
+725
+],
+"dev_keyboard/palette": [
+-200,
+1150
+],
+"dev_keyboard/profile": [
+-800,
+1150
+],
+"dev_keyboard/rename": [
+-600,
+900
+],
+"dev_lcxl_mk2": [
+-100,
+700
+],
+"dev_lcxl_mk2/av_map": [
+-400,
+1150
+],
+"dev_lcxl_mk2/guard": [
+-400,
+900
+],
+"dev_lcxl_mk2/guard_callbacks": [
+-400,
+750
+],
+"dev_lcxl_mk2/led_state": [
+200,
+900
+],
+"dev_lcxl_mk2/lights_map": [
+-425,
+550
+],
+"dev_lcxl_mk2/midi": [
+-200,
+900
+],
+"dev_lcxl_mk2/midi_in": [
+-800,
+900
+],
+"dev_lcxl_mk2/midiout": [
+0,
+900
+],
+"dev_lcxl_mk2/names": [
+-600,
+1150
+],
+"dev_lcxl_mk2/page_exec": [
+-200,
+550
+],
+"dev_lcxl_mk2/palette": [
+-200,
+1150
+],
+"dev_lcxl_mk2/profile": [
+-800,
+1150
+],
+"dev_lcxl_mk2/rename": [
+-600,
+900
+],
+"dev_lcxl_mk2/sysex": [
+-600,
+750
+],
+"dev_lcxl_mk2/sysex_callbacks": [
+-200,
+750
+],
+"folder_watch": [
+-675,
+75
+],
+"frame_exec": [
+-475,
+200
+],
+"kernel": [
+-100,
+-50
+],
+"kernel/license": [
+0,
+0
+],
+"kernel/out_tier": [
+500,
+150
+],
+"kernel/part": [
+0,
+300
+],
+"kernel/polarlic": [
+0,
+150
+],
+"kernel/tick": [
+200,
+300
+],
+"kernel/tier": [
+200,
+150
+],
+"learn_td": [
+-675,
+325
+],
+"midi_gate": [
+-675,
+-550
+],
+"midi_live": [
+-675,
+-425
+],
+"midi_part": [
+-675,
+-175
+],
+"midi_web": [
+-675,
+-300
+],
+"par_exec": [
+-675,
+200
+],
+"pkg": [
+-675,
+-675
+],
+"tier": [
+150,
+-25
+],
+"ui": [
+400,
+-75
+],
+"ui/keys": [
+-75,
+-175
+],
+"ui/keys_callbacks": [
+-250,
+-175
+],
+"ui/keys_callbacks1": [
+-75,
+125
+],
+"ui/mouse": [
+100,
+-175
+],
+"ui/web": [
+-75,
+-25
+],
+"web_callbacks": [
+625,
+-225
+],
+"webserver": [
+400,
+-225
+],
+"window": [
+600,
+-75
+]
+}

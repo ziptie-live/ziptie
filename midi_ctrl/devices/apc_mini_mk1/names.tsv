@@ -1,0 +1,91 @@
+map	name	what
+b1	A1	APC Grid row 1
+b2	A2	APC Grid row 1
+b3	A3	APC Grid row 1
+b4	A4	APC Grid row 1
+b5	A5	APC Grid row 1
+b6	A6	APC Grid row 1
+b7	A7	APC Grid row 1
+b8	A8	APC Grid row 1
+b9	B1	APC Grid row 2
+b10	B2	APC Grid row 2
+b11	B3	APC Grid row 2
+b12	B4	APC Grid row 2
+b13	B5	APC Grid row 2
+b14	B6	APC Grid row 2
+b15	B7	APC Grid row 2
+b16	B8	APC Grid row 2
+b17	C1	APC Grid row 3
+b18	C2	APC Grid row 3
+b19	C3	APC Grid row 3
+b20	C4	APC Grid row 3
+b21	C5	APC Grid row 3
+b22	C6	APC Grid row 3
+b23	C7	APC Grid row 3
+b24	C8	APC Grid row 3
+b25	D1	APC Grid row 4
+b26	D2	APC Grid row 4
+b27	D3	APC Grid row 4
+b28	D4	APC Grid row 4
+b29	D5	APC Grid row 4
+b30	D6	APC Grid row 4
+b31	D7	APC Grid row 4
+b32	D8	APC Grid row 4
+b33	E1	APC Grid row 5
+b34	E2	APC Grid row 5
+b35	E3	APC Grid row 5
+b36	E4	APC Grid row 5
+b37	E5	APC Grid row 5
+b38	E6	APC Grid row 5
+b39	E7	APC Grid row 5
+b40	E8	APC Grid row 5
+b41	F1	APC Grid row 6
+b42	F2	APC Grid row 6
+b43	F3	APC Grid row 6
+b44	F4	APC Grid row 6
+b45	F5	APC Grid row 6
+b46	F6	APC Grid row 6
+b47	F7	APC Grid row 6
+b48	F8	APC Grid row 6
+b49	G1	APC Grid row 7
+b50	G2	APC Grid row 7
+b51	G3	APC Grid row 7
+b52	G4	APC Grid row 7
+b53	G5	APC Grid row 7
+b54	G6	APC Grid row 7
+b55	G7	APC Grid row 7
+b56	G8	APC Grid row 7
+b57	H1	APC Grid row 8
+b58	H2	APC Grid row 8
+b59	H3	APC Grid row 8
+b60	H4	APC Grid row 8
+b61	H5	APC Grid row 8
+b62	H6	APC Grid row 8
+b63	H7	APC Grid row 8
+b64	H8	APC Grid row 8
+b65	UP	APC Track buttons
+b66	DOWN	APC Track buttons
+b67	LEFT	APC Track buttons
+b68	RIGHT	APC Track buttons
+b69	F_CTRL_VOLUME	APC Track buttons
+b70	F_CTRL_PAN	APC Track buttons
+b71	F_CTRL_SEND	APC Track buttons
+b72	F_CTRL_DEVICE	APC Track buttons
+b73	CLIP_STOP	APC Scene launch buttons
+b74	SOLO	APC Scene launch buttons
+b75	REC_ARM	APC Scene launch buttons
+b76	MUTE	APC Scene launch buttons
+b77	SELECT	APC Scene launch buttons
+b78	SELECT2	APC Scene launch buttons
+b79	SELECT3	APC Scene launch buttons
+b80	STOP_ALL	APC Scene launch buttons
+b81	SHIFT	APC Shift
+s1	S1	APC Faders
+s2	S2	APC Faders
+s3	S3	APC Faders
+s4	S4	APC Faders
+s5	S5	APC Faders
+s6	S6	APC Faders
+s7	S7	APC Faders
+s8	S8	APC Faders
+s9	Master	APC Faders

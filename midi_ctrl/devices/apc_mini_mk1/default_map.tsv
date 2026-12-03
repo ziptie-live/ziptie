@@ -1,0 +1,55 @@
+page	control	id	shift	opts
+#format	2			
+#page	Page 1			
+Page 1	F_CTRL_DEVICE	page		
+Page 1	A1	av.scene.slot1	av.scene.takeslot1	
+Page 1	A2	av.scene.slot2	av.scene.takeslot2	
+Page 1	A3	av.scene.slot3	av.scene.takeslot3	
+Page 1	A4	av.scene.slot4	av.scene.takeslot4	
+Page 1	A5	av.scene.slot5	av.scene.takeslot5	
+Page 1	A6	av.scene.slot6	av.scene.takeslot6	
+Page 1	A7	av.scene.slot7	av.scene.takeslot7	
+Page 1	A8	av.scene.slot8	av.scene.takeslot8	
+Page 1	B1	av.scene.slot9	av.scene.takeslot9	
+Page 1	B2	av.scene.slot10	av.scene.takeslot10	
+Page 1	B3	av.scene.slot11	av.scene.takeslot11	
+Page 1	B4	av.scene.slot12	av.scene.takeslot12	
+Page 1	B5	av.scene.slot13	av.scene.takeslot13	
+Page 1	B6	av.scene.slot14	av.scene.takeslot14	
+Page 1	B7	av.scene.slot15	av.scene.takeslot15	
+Page 1	B8	av.scene.slot16	av.scene.takeslot16	
+Page 1	C1	av.effect.takeslot1	av.effect.slot1	
+Page 1	C2	av.effect.takeslot2	av.effect.slot2	
+Page 1	C3	av.effect.takeslot3	av.effect.slot3	
+Page 1	C4	av.effect.takeslot4	av.effect.slot4	
+Page 1	C5	av.effect.takeslot5	av.effect.slot5	
+Page 1	C6	av.effect.takeslot6	av.effect.slot6	
+Page 1	C7	av.effect.takeslot7	av.effect.slot7	
+Page 1	C8	av.effect.takeslot8	av.effect.slot8	
+Page 1	D1	av.effect.takeslot9	av.effect.slot9	
+Page 1	D2	av.effect.takeslot10	av.effect.slot10	
+Page 1	D3	av.effect.takeslot11	av.effect.slot11	
+Page 1	D4	av.effect.takeslot12	av.effect.slot12	
+Page 1	D5	av.effect.takeslot13	av.effect.slot13	
+Page 1	D6	av.effect.takeslot14	av.effect.slot14	
+Page 1	D7	av.effect.takeslot15	av.effect.slot15	
+Page 1	D8	av.effect.takeslot16	av.effect.slot16	
+Page 1	E1	av.scene.presetprev		
+Page 1	E2	av.scene.presetnext		
+Page 1	E3	av.effect.presetprev		
+Page 1	E4	av.effect.presetnext		
+Page 1	H1	av.scene.go		
+Page 1	H2	av.scene.cut		
+Page 1	H3	av.effect.go		
+Page 1	H4	av.effect.cut		
+Page 1	H5	av.freeze		
+Page 1	H6	core.tap		
+Page 1	H7	av.ftb		
+Page 1	H8	av.blackout		
+Page 1	UP	av.scene.pageprev		
+Page 1	DOWN	av.scene.pagenext		
+Page 1	LEFT	av.effect.pageprev		
+Page 1	RIGHT	av.effect.pagenext		
+Page 1	S1	av.scene.fader		
+Page 1	S2	av.effect.fader		
+Page 1	Master	av.master		

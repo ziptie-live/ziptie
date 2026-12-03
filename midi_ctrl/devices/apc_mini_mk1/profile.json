@@ -1,0 +1,1602 @@
+{
+ "id": "apc_mini_mk1",
+ "name": "Akai APC Mini MK1",
+ "match": "APC MINI",
+ "banks": [
+  {
+   "suffix": "",
+   "label": "APC",
+   "channel": 1
+  }
+ ],
+ "grid": [
+  9,
+  12
+ ],
+ "controls": [
+  {
+   "base": "G11",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    56
+   ],
+   "cell": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "led": 56,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G12",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    57
+   ],
+   "cell": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "led": 57,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G13",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    58
+   ],
+   "cell": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "led": 58,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G14",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    59
+   ],
+   "cell": [
+    4,
+    1,
+    1,
+    1
+   ],
+   "led": 59,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G15",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    60
+   ],
+   "cell": [
+    5,
+    1,
+    1,
+    1
+   ],
+   "led": 60,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G16",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    61
+   ],
+   "cell": [
+    6,
+    1,
+    1,
+    1
+   ],
+   "led": 61,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G17",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    62
+   ],
+   "cell": [
+    7,
+    1,
+    1,
+    1
+   ],
+   "led": 62,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G18",
+   "kind": "button",
+   "group": "Grid row 1",
+   "msg": [
+    "note",
+    63
+   ],
+   "cell": [
+    8,
+    1,
+    1,
+    1
+   ],
+   "led": 63,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G21",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    48
+   ],
+   "cell": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "led": 48,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G22",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    49
+   ],
+   "cell": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "led": 49,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G23",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    50
+   ],
+   "cell": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "led": 50,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G24",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    51
+   ],
+   "cell": [
+    4,
+    2,
+    1,
+    1
+   ],
+   "led": 51,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G25",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    52
+   ],
+   "cell": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "led": 52,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G26",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    53
+   ],
+   "cell": [
+    6,
+    2,
+    1,
+    1
+   ],
+   "led": 53,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G27",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    54
+   ],
+   "cell": [
+    7,
+    2,
+    1,
+    1
+   ],
+   "led": 54,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G28",
+   "kind": "button",
+   "group": "Grid row 2",
+   "msg": [
+    "note",
+    55
+   ],
+   "cell": [
+    8,
+    2,
+    1,
+    1
+   ],
+   "led": 55,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G31",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    40
+   ],
+   "cell": [
+    1,
+    3,
+    1,
+    1
+   ],
+   "led": 40,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G32",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    41
+   ],
+   "cell": [
+    2,
+    3,
+    1,
+    1
+   ],
+   "led": 41,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G33",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    42
+   ],
+   "cell": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "led": 42,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G34",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    43
+   ],
+   "cell": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "led": 43,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G35",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    44
+   ],
+   "cell": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "led": 44,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G36",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    45
+   ],
+   "cell": [
+    6,
+    3,
+    1,
+    1
+   ],
+   "led": 45,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G37",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    46
+   ],
+   "cell": [
+    7,
+    3,
+    1,
+    1
+   ],
+   "led": 46,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G38",
+   "kind": "button",
+   "group": "Grid row 3",
+   "msg": [
+    "note",
+    47
+   ],
+   "cell": [
+    8,
+    3,
+    1,
+    1
+   ],
+   "led": 47,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G41",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    32
+   ],
+   "cell": [
+    1,
+    4,
+    1,
+    1
+   ],
+   "led": 32,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G42",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    33
+   ],
+   "cell": [
+    2,
+    4,
+    1,
+    1
+   ],
+   "led": 33,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G43",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    34
+   ],
+   "cell": [
+    3,
+    4,
+    1,
+    1
+   ],
+   "led": 34,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G44",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    35
+   ],
+   "cell": [
+    4,
+    4,
+    1,
+    1
+   ],
+   "led": 35,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G45",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    36
+   ],
+   "cell": [
+    5,
+    4,
+    1,
+    1
+   ],
+   "led": 36,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G46",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    37
+   ],
+   "cell": [
+    6,
+    4,
+    1,
+    1
+   ],
+   "led": 37,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G47",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    38
+   ],
+   "cell": [
+    7,
+    4,
+    1,
+    1
+   ],
+   "led": 38,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G48",
+   "kind": "button",
+   "group": "Grid row 4",
+   "msg": [
+    "note",
+    39
+   ],
+   "cell": [
+    8,
+    4,
+    1,
+    1
+   ],
+   "led": 39,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G51",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    24
+   ],
+   "cell": [
+    1,
+    5,
+    1,
+    1
+   ],
+   "led": 24,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G52",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    25
+   ],
+   "cell": [
+    2,
+    5,
+    1,
+    1
+   ],
+   "led": 25,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G53",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    26
+   ],
+   "cell": [
+    3,
+    5,
+    1,
+    1
+   ],
+   "led": 26,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G54",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    27
+   ],
+   "cell": [
+    4,
+    5,
+    1,
+    1
+   ],
+   "led": 27,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G55",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    28
+   ],
+   "cell": [
+    5,
+    5,
+    1,
+    1
+   ],
+   "led": 28,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G56",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    29
+   ],
+   "cell": [
+    6,
+    5,
+    1,
+    1
+   ],
+   "led": 29,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G57",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    30
+   ],
+   "cell": [
+    7,
+    5,
+    1,
+    1
+   ],
+   "led": 30,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G58",
+   "kind": "button",
+   "group": "Grid row 5",
+   "msg": [
+    "note",
+    31
+   ],
+   "cell": [
+    8,
+    5,
+    1,
+    1
+   ],
+   "led": 31,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G61",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    16
+   ],
+   "cell": [
+    1,
+    6,
+    1,
+    1
+   ],
+   "led": 16,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G62",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    17
+   ],
+   "cell": [
+    2,
+    6,
+    1,
+    1
+   ],
+   "led": 17,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G63",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    18
+   ],
+   "cell": [
+    3,
+    6,
+    1,
+    1
+   ],
+   "led": 18,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G64",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    19
+   ],
+   "cell": [
+    4,
+    6,
+    1,
+    1
+   ],
+   "led": 19,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G65",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    20
+   ],
+   "cell": [
+    5,
+    6,
+    1,
+    1
+   ],
+   "led": 20,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G66",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    21
+   ],
+   "cell": [
+    6,
+    6,
+    1,
+    1
+   ],
+   "led": 21,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G67",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    22
+   ],
+   "cell": [
+    7,
+    6,
+    1,
+    1
+   ],
+   "led": 22,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G68",
+   "kind": "button",
+   "group": "Grid row 6",
+   "msg": [
+    "note",
+    23
+   ],
+   "cell": [
+    8,
+    6,
+    1,
+    1
+   ],
+   "led": 23,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G71",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    8
+   ],
+   "cell": [
+    1,
+    7,
+    1,
+    1
+   ],
+   "led": 8,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G72",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    9
+   ],
+   "cell": [
+    2,
+    7,
+    1,
+    1
+   ],
+   "led": 9,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G73",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    10
+   ],
+   "cell": [
+    3,
+    7,
+    1,
+    1
+   ],
+   "led": 10,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G74",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    11
+   ],
+   "cell": [
+    4,
+    7,
+    1,
+    1
+   ],
+   "led": 11,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G75",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    12
+   ],
+   "cell": [
+    5,
+    7,
+    1,
+    1
+   ],
+   "led": 12,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G76",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    13
+   ],
+   "cell": [
+    6,
+    7,
+    1,
+    1
+   ],
+   "led": 13,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G77",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    14
+   ],
+   "cell": [
+    7,
+    7,
+    1,
+    1
+   ],
+   "led": 14,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G78",
+   "kind": "button",
+   "group": "Grid row 7",
+   "msg": [
+    "note",
+    15
+   ],
+   "cell": [
+    8,
+    7,
+    1,
+    1
+   ],
+   "led": 15,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G81",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    0
+   ],
+   "cell": [
+    1,
+    8,
+    1,
+    1
+   ],
+   "led": 0,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G82",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    1
+   ],
+   "cell": [
+    2,
+    8,
+    1,
+    1
+   ],
+   "led": 1,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G83",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    2
+   ],
+   "cell": [
+    3,
+    8,
+    1,
+    1
+   ],
+   "led": 2,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G84",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    3
+   ],
+   "cell": [
+    4,
+    8,
+    1,
+    1
+   ],
+   "led": 3,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G85",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    4
+   ],
+   "cell": [
+    5,
+    8,
+    1,
+    1
+   ],
+   "led": 4,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G86",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    5
+   ],
+   "cell": [
+    6,
+    8,
+    1,
+    1
+   ],
+   "led": 5,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G87",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    6
+   ],
+   "cell": [
+    7,
+    8,
+    1,
+    1
+   ],
+   "led": 6,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "G88",
+   "kind": "button",
+   "group": "Grid row 8",
+   "msg": [
+    "note",
+    7
+   ],
+   "cell": [
+    8,
+    8,
+    1,
+    1
+   ],
+   "led": 7,
+   "ledcolors": "grid"
+  },
+  {
+   "base": "T1",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    64
+   ],
+   "cell": [
+    1,
+    9,
+    1,
+    1
+   ],
+   "led": 64,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T2",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    65
+   ],
+   "cell": [
+    2,
+    9,
+    1,
+    1
+   ],
+   "led": 65,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T3",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    66
+   ],
+   "cell": [
+    3,
+    9,
+    1,
+    1
+   ],
+   "led": 66,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T4",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    67
+   ],
+   "cell": [
+    4,
+    9,
+    1,
+    1
+   ],
+   "led": 67,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T5",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    68
+   ],
+   "cell": [
+    5,
+    9,
+    1,
+    1
+   ],
+   "led": 68,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T6",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    69
+   ],
+   "cell": [
+    6,
+    9,
+    1,
+    1
+   ],
+   "led": 69,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T7",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    70
+   ],
+   "cell": [
+    7,
+    9,
+    1,
+    1
+   ],
+   "led": 70,
+   "ledcolors": "red"
+  },
+  {
+   "base": "T8",
+   "kind": "button",
+   "group": "Track buttons",
+   "msg": [
+    "note",
+    71
+   ],
+   "cell": [
+    8,
+    9,
+    1,
+    1
+   ],
+   "led": 71,
+   "ledcolors": "red"
+  },
+  {
+   "base": "C1",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    82
+   ],
+   "cell": [
+    9,
+    1,
+    1,
+    1
+   ],
+   "led": 82,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C2",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    83
+   ],
+   "cell": [
+    9,
+    2,
+    1,
+    1
+   ],
+   "led": 83,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C3",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    84
+   ],
+   "cell": [
+    9,
+    3,
+    1,
+    1
+   ],
+   "led": 84,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C4",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    85
+   ],
+   "cell": [
+    9,
+    4,
+    1,
+    1
+   ],
+   "led": 85,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C5",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    86
+   ],
+   "cell": [
+    9,
+    5,
+    1,
+    1
+   ],
+   "led": 86,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C6",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    87
+   ],
+   "cell": [
+    9,
+    6,
+    1,
+    1
+   ],
+   "led": 87,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C7",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    88
+   ],
+   "cell": [
+    9,
+    7,
+    1,
+    1
+   ],
+   "led": 88,
+   "ledcolors": "green"
+  },
+  {
+   "base": "C8",
+   "kind": "button",
+   "group": "Scene launch buttons",
+   "msg": [
+    "note",
+    89
+   ],
+   "cell": [
+    9,
+    8,
+    1,
+    1
+   ],
+   "led": 89,
+   "ledcolors": "green"
+  },
+  {
+   "base": "Shift",
+   "kind": "button",
+   "group": "Shift",
+   "msg": [
+    "note",
+    98
+   ],
+   "cell": [
+    9,
+    9,
+    1,
+    1
+   ],
+   "led": null
+  },
+  {
+   "base": "F1",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    48
+   ],
+   "cell": [
+    1,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F2",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    49
+   ],
+   "cell": [
+    2,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F3",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    50
+   ],
+   "cell": [
+    3,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F4",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    51
+   ],
+   "cell": [
+    4,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F5",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    52
+   ],
+   "cell": [
+    5,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F6",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    53
+   ],
+   "cell": [
+    6,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F7",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    54
+   ],
+   "cell": [
+    7,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "F8",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    55
+   ],
+   "cell": [
+    8,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  },
+  {
+   "base": "Master",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    56
+   ],
+   "cell": [
+    9,
+    10,
+    1,
+    3
+   ],
+   "led": null
+  }
+ ],
+ "led": {
+  "driver": "note",
+  "channel": 1,
+  "velocity": {
+   "grid": {
+    "off": 0,
+    "green": 1,
+    "green_blink": 2,
+    "red": 3,
+    "red_blink": 4,
+    "yellow": 5,
+    "yellow_blink": 6
+   },
+   "red": {
+    "off": 0,
+    "red": 1,
+    "red_blink": 2
+   },
+   "green": {
+    "off": 0,
+    "green": 1,
+    "green_blink": 2
+   }
+  }
+ },
+ "learn": "T8",
+ "modifier": "Shift",
+ "template_sysex": false,
+ "cues": {
+  "scene": [
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18"
+  ],
+  "effect": [
+   "G21",
+   "G22",
+   "G23",
+   "G24",
+   "G25",
+   "G26",
+   "G27",
+   "G28",
+   "G31",
+   "G32",
+   "G33",
+   "G34",
+   "G35",
+   "G36",
+   "G37",
+   "G38"
+  ]
+ },
+ "device_comp": null,
+ "tips": {
+  "learn": "Track 8",
+  "modifier": "Shift",
+  "panic": "hold Track 8 for 2 s"
+ }
+}

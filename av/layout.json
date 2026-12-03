@@ -1,0 +1,330 @@
+{
+"AvExt": [
+-75,
+1150
+],
+"auth": [
+275,
+1300
+],
+"av_commands": [
+-550,
+900
+],
+"av_common": [
+-850,
+1200
+],
+"av_modules": [
+-550,
+1275
+],
+"av_net": [
+-550,
+1400
+],
+"av_part": [
+-550,
+775
+],
+"av_recover": [
+-550,
+1150
+],
+"av_sync": [
+-550,
+1025
+],
+"av_transport": [
+-550,
+650
+],
+"av_ui": [
+-550,
+1525
+],
+"folder_watch": [
+275,
+875
+],
+"frame_exec": [
+475,
+1025
+],
+"in_scene_a": [
+-275,
+25
+],
+"in_scene_b": [
+-275,
+-125
+],
+"kernel": [
+-75,
+-75
+],
+"kernel/cap_cur_scene": [
+1600,
+750
+],
+"kernel/cap_next_effect": [
+1600,
+450
+],
+"kernel/cap_next_scene": [
+1600,
+600
+],
+"kernel/cap_program": [
+1600,
+1050
+],
+"kernel/cap_scenemix": [
+1600,
+900
+],
+"kernel/cur_effect": [
+975,
+1250
+],
+"kernel/cur_scene": [
+500,
+750
+],
+"kernel/effect_a": [
+525,
+1250
+],
+"kernel/effect_b": [
+525,
+1100
+],
+"kernel/effect_mix": [
+975,
+1400
+],
+"kernel/freeze": [
+1175,
+1400
+],
+"kernel/lic_cur_scene": [
+2350,
+750
+],
+"kernel/lic_next_effect": [
+2350,
+450
+],
+"kernel/lic_next_scene": [
+2350,
+600
+],
+"kernel/lic_program": [
+2350,
+1050
+],
+"kernel/lic_scenemix": [
+2350,
+900
+],
+"kernel/license": [
+1875,
+2075
+],
+"kernel/locked_black": [
+1600,
+50
+],
+"kernel/locked_over": [
+1950,
+75
+],
+"kernel/master": [
+1375,
+1400
+],
+"kernel/next_effect": [
+975,
+1100
+],
+"kernel/next_scene": [
+500,
+600
+],
+"kernel/out_cur_scene": [
+2550,
+750
+],
+"kernel/out_next_effect": [
+2550,
+450
+],
+"kernel/out_next_scene": [
+2550,
+600
+],
+"kernel/out_program": [
+2550,
+1050
+],
+"kernel/out_scenemix": [
+2550,
+900
+],
+"kernel/out_tier": [
+1875,
+1925
+],
+"kernel/part": [
+1375,
+2075
+],
+"kernel/polarlic": [
+1375,
+1925
+],
+"kernel/scene_a": [
+75,
+750
+],
+"kernel/scene_b": [
+75,
+600
+],
+"kernel/scene_mix": [
+500,
+925
+],
+"kernel/tick": [
+1625,
+2075
+],
+"kernel/tier": [
+1625,
+1925
+],
+"kernel/watermark": [
+1600,
+200
+],
+"kernel/wm_cur_scene": [
+1925,
+750
+],
+"kernel/wm_next_effect": [
+1925,
+450
+],
+"kernel/wm_next_scene": [
+1925,
+600
+],
+"kernel/wm_program": [
+1925,
+1050
+],
+"kernel/wm_scenemix": [
+1925,
+900
+],
+"out_cur_scene": [
+350,
+-150
+],
+"out_next_effect": [
+350,
+-425
+],
+"out_next_scene": [
+350,
+-300
+],
+"out_program": [
+350,
+100
+],
+"out_scenemix": [
+350,
+-25
+],
+"par_exec": [
+275,
+1025
+],
+"partargets": [
+-825,
+700
+],
+"perf": [
+-450,
+475
+],
+"pkg": [
+-75,
+1300
+],
+"preview_effect_a": [
+-700,
+-25
+],
+"preview_effect_b": [
+-700,
+-145
+],
+"preview_program": [
+350,
+250
+],
+"preview_scene_a": [
+-700,
+225
+],
+"preview_scene_b": [
+-700,
+100
+],
+"preview_src_effect_a": [
+-950,
+-25
+],
+"preview_src_effect_b": [
+-950,
+-145
+],
+"preview_src_scene_a": [
+-950,
+225
+],
+"preview_src_scene_b": [
+-950,
+100
+],
+"telemetry": [
+475,
+1425
+],
+"thumb_cap": [
+-700,
+-275
+],
+"thumb_src": [
+-950,
+-275
+],
+"tier": [
+350,
+425
+],
+"ui_config": [
+275,
+1425
+],
+"web_callbacks": [
+275,
+1175
+],
+"webserver": [
+475,
+1175
+]
+}

@@ -1,0 +1,19 @@
+page	control	id	shift	opts
+#format	2			
+#page	Page 1			
+Page 1	K1	av.scene.slot1		
+Page 1	K2	av.scene.slot2		
+Page 1	K3	av.scene.slot3		
+Page 1	K4	av.scene.slot4		
+Page 1	K5	av.effect.slot1		
+Page 1	K6	av.effect.slot2		
+Page 1	K7	av.effect.slot3		
+Page 1	K8	av.effect.slot4		
+Page 1	KR	page		
+Page 1	KSPACE	av.scene.go		
+Page 1	KENTER	av.scene.cut		
+Page 1	KLEFT	av.scene.prev		
+Page 1	KRIGHT	av.scene.next		
+Page 1	KE	av.effect.go		
+Page 1	KB	av.ftb		
+Page 1	KF	av.freeze		
