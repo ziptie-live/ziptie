@@ -1,0 +1,303 @@
+{
+ "id": "akai_lpd8_mk2",
+ "name": "AKAI LPD8 (mk2)",
+ "match": "lpd 8",
+ "banks": [
+  {
+   "suffix": "",
+   "label": "Main",
+   "channel": 1
+  }
+ ],
+ "controls": [
+  {
+   "base": "pad1",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    36
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    2.0,
+    15.0,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad2",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    37
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    16.5,
+    15.0,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad3",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    38
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    31.0,
+    15.0,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad4",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    39
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    45.5,
+    15.0,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad5",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    40
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    2.0,
+    4.5,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad6",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    41
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    16.5,
+    4.5,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad7",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    42
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    31.0,
+    4.5,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "pad8",
+   "kind": "button",
+   "group": "pad",
+   "msg": [
+    "note",
+    43
+   ],
+   "led": null,
+   "ch": 10,
+   "rect": [
+    45.5,
+    4.5,
+    14.5,
+    10.5
+   ]
+  },
+  {
+   "base": "k1",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    70
+   ],
+   "led": null,
+   "rect": [
+    63.0,
+    4.5,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k2",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    71
+   ],
+   "led": null,
+   "rect": [
+    71.75,
+    4.5,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k3",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    72
+   ],
+   "led": null,
+   "rect": [
+    80.5,
+    4.5,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k4",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    73
+   ],
+   "led": null,
+   "rect": [
+    89.25,
+    4.5,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k5",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    74
+   ],
+   "led": null,
+   "rect": [
+    63.0,
+    15.0,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k6",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    75
+   ],
+   "led": null,
+   "rect": [
+    71.75,
+    15.0,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k7",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    76
+   ],
+   "led": null,
+   "rect": [
+    80.5,
+    15.0,
+    8.75,
+    10.5
+   ]
+  },
+  {
+   "base": "k8",
+   "kind": "knob",
+   "group": "knob",
+   "msg": [
+    "cc",
+    77
+   ],
+   "led": null,
+   "rect": [
+    89.25,
+    15.0,
+    8.75,
+    10.5
+   ]
+  }
+ ],
+ "led": {},
+ "learn": "",
+ "modifier": "",
+ "template_sysex": false,
+ "cues": {
+  "scene": [],
+  "effect": []
+ },
+ "device_comp": null,
+ "tips": {},
+ "grid": [
+  1,
+  1
+ ],
+ "library": {
+  "from": "open-audiovisual",
+  "id": "akai-lpd8",
+  "maker": "AKAI Professional",
+  "license": "MIT",
+  "url": "https://github.com/frank890417/open-audiovisual/blob/main/packages/midi/profiles/akai-lpd8.json"
+ },
+ "face": {
+  "w": 100.0,
+  "h": 27.0
+ }
+}

@@ -1,0 +1,29 @@
+page	control	id	shift	opts
+#format	2			
+#page	Page 1			
+Page 1	Mute	page		
+Page 1	P1	av.scene.fadetime		
+Page 1	P2	av.effect.fadetime		
+Page 1	S1	av.scene.fader		
+Page 1	S2	av.effect.fader		
+Page 1	S3	av.master		
+Page 1	TF1	av.scene.slot1	av.effect.takeslot1	
+Page 1	TF2	av.scene.slot2	av.effect.takeslot2	
+Page 1	TF3	av.scene.slot3	av.effect.takeslot3	
+Page 1	TF4	av.scene.slot4	av.effect.takeslot4	
+Page 1	TF5	av.scene.slot5	av.effect.takeslot5	
+Page 1	TF6	av.scene.slot6	av.effect.takeslot6	
+Page 1	TF7	av.scene.slot7	av.effect.takeslot7	
+Page 1	TF8	av.scene.slot8	av.effect.takeslot8	
+Page 1	TC1	av.scene.go		
+Page 1	TC2	av.scene.cut		
+Page 1	TC3	av.effect.go		
+Page 1	TC4	av.effect.cut		
+Page 1	TC6	av.freeze		
+Page 1	TC7	av.ftb		
+Page 1	TC8	av.blackout		
+Page 1	Left	av.scene.pageprev		
+Page 1	Right	av.scene.pagenext		
+Page 1	Up	av.effect.pageprev		
+Page 1	Down	av.effect.pagenext		
+Page 1	Solo	core.tap		

@@ -1,0 +1,16 @@
+state	red	green	blink	meaning
+free	0	0	0	control not used
+following	0	3	0	linked knob in sync: moving it moves the parameter
+overwritten	3	0	1	linked knob overwritten (UI / preset / scene change): turn it to the live value to pick up
+overwritten_pvw	2	0	0	linked knob overwritten on PREVIEW only: turn it to pick up before taking it live
+linked_offair	0	1	0	linked, but no linked project is on program / preview
+show	1	1	0	AV show button (AUTO / T-bar) idle
+show_active	3	3	1	AV show button while its transition runs
+cue_program	3	0	1	cue button of the scene / effect on PROGRAM
+cue_preview	0	3	0	cue button of the scene / effect on PREVIEW
+cue_other	1	1	0	cue button of another scene / effect
+cue_empty	0	0	0	cue button with no scene / effect in that slot
+button_link	0	1	0	button linked to a parameter (envelope)
+button_held	0	3	0	that button while held
+learn	3	3	1	Record Arm while learn is armed
+unknown	1	0	0	linked knob not moved since TD started: MIDI does not know where it is yet

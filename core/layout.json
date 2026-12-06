@@ -1,0 +1,410 @@
+{
+"CoreExt": [
+1225,
+-25
+],
+"actions": [
+-300,
+425
+],
+"auth": [
+1225,
+125
+],
+"build": [
+-300,
+695
+],
+"clock": [
+-1050,
+525
+],
+"clocklib": [
+675,
+-650
+],
+"core_clock": [
+850,
+-650
+],
+"core_cues": [
+850,
+-400
+],
+"core_diag": [
+850,
+-525
+],
+"core_licproxy": [
+850,
+-25
+],
+"core_show": [
+850,
+350
+],
+"core_web": [
+850,
+600
+],
+"core_webcmd": [
+850,
+475
+],
+"cuelib": [
+850,
+225
+],
+"cues": [
+225,
+295
+],
+"diaglib": [
+675,
+-525
+],
+"find_user": [
+50,
+295
+],
+"idslib": [
+850,
+-775
+],
+"kernel": [
+-75,
+-55
+],
+"kernel/in_cmd": [
+0,
+0
+],
+"kernel/licence": [
+0,
+300
+],
+"kernel/license": [
+0,
+150
+],
+"kernel/out_state": [
+500,
+300
+],
+"kernel/polarlic": [
+0,
+450
+],
+"kernel/state": [
+250,
+300
+],
+"kernel/tick": [
+250,
+450
+],
+"layouts": [
+-300,
+295
+],
+"lic_cmd": [
+-300,
+-30
+],
+"lic_state": [
+200,
+-30
+],
+"link": [
+-1250,
+525
+],
+"link_callbacks": [
+-1250,
+650
+],
+"live_gen": [
+-1050,
+375
+],
+"live_merge": [
+-850,
+375
+],
+"out_live": [
+-650,
+375
+],
+"par_exec": [
+225,
+695
+],
+"partargets": [
+850,
+-150
+],
+"parts": [
+-125,
+295
+],
+"perf": [
+-1450,
+520
+],
+"pkg": [
+850,
+100
+],
+"policylib": [
+850,
+-275
+],
+"problems": [
+50,
+570
+],
+"showlib": [
+575,
+475
+],
+"sources": [
+225,
+425
+],
+"sources_gen": [
+-650,
+500
+],
+"sources_gen/every_beats16": [
+-1000,
+180
+],
+"sources_gen/every_beats2": [
+-1000,
+450
+],
+"sources_gen/every_beats4": [
+-1000,
+360
+],
+"sources_gen/every_beats8": [
+-1000,
+270
+],
+"sources_gen/every_in": [
+-800,
+300
+],
+"sources_gen/every_index": [
+-600,
+300
+],
+"sources_gen/every_pulse": [
+-200,
+300
+],
+"sources_gen/every_step": [
+-400,
+300
+],
+"sources_gen/fall": [
+-400,
+600
+],
+"sources_gen/fall_in": [
+-600,
+600
+],
+"sources_gen/lfo_beats1": [
+-1000,
+910
+],
+"sources_gen/lfo_beats2": [
+-1000,
+820
+],
+"sources_gen/lfo_beats3": [
+-1000,
+730
+],
+"sources_gen/lfo_beats4": [
+-1000,
+640
+],
+"sources_gen/lfo_in": [
+-800,
+850
+],
+"sources_gen/lfo_phase": [
+-600,
+850
+],
+"sources_gen/lfo_wave": [
+-400,
+850
+],
+"sources_gen/merge": [
+0,
+450
+],
+"sources_gen/out": [
+200,
+450
+],
+"sources_gen/rand_beats1": [
+-1000,
+10
+],
+"sources_gen/rand_beats2": [
+-1000,
+-80
+],
+"sources_gen/rand_smooth1": [
+-600,
+10
+],
+"sources_gen/rand_smooth2": [
+-600,
+-80
+],
+"sources_gen/rand_value1": [
+-800,
+10
+],
+"sources_gen/rand_value2": [
+-800,
+-80
+],
+"targets": [
+-125,
+425
+],
+"telemetry": [
+50,
+695
+],
+"textures": [
+50,
+425
+],
+"tick": [
+-125,
+695
+],
+"tx_av_effect_next": [
+-1150,
+-365
+],
+"tx_av_program": [
+-1150,
+-5
+],
+"tx_av_scene_current": [
+-1150,
+-125
+],
+"tx_av_scene_next": [
+-1150,
+-245
+],
+"ui": [
+-900,
+-200
+],
+"ui/composite": [
+0,
+100
+],
+"ui/composite_compute": [
+320,
+-120
+],
+"ui/composite_info": [
+160,
+-120
+],
+"ui/composite_pixel": [
+-200,
+-350
+],
+"ui/composite_pixel1": [
+0,
+-120
+],
+"ui/keys": [
+0,
+-500
+],
+"ui/keys_callbacks": [
+200,
+-500
+],
+"ui/keys_callbacks1": [
+0,
+-120
+],
+"ui/mouse": [
+0,
+-350
+],
+"ui/out1": [
+200,
+100
+],
+"ui/tex0": [
+-400,
+150
+],
+"ui/tex1": [
+-400,
+60
+],
+"ui/tex2": [
+-400,
+-30
+],
+"ui/tex3": [
+-400,
+-120
+],
+"ui/tex4": [
+-400,
+-210
+],
+"ui/tex5": [
+-400,
+-300
+],
+"ui/tex6": [
+-400,
+-390
+],
+"ui/tex7": [
+-400,
+-480
+],
+"ui/web": [
+-400,
+300
+],
+"ui_window": [
+-700,
+-200
+],
+"user_exec": [
+50,
+145
+],
+"web_callbacks": [
+-875,
+100
+],
+"webserver": [
+-675,
+100
+],
+"webserver_callbacks": [
+-475,
+180
+]
+}

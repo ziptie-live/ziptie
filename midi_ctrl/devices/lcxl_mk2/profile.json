@@ -1,0 +1,1017 @@
+{
+ "id": "lcxl_mk2",
+ "name": "Novation Launch Control XL MK2",
+ "match": "Launch Control XL",
+ "banks": [
+  {
+   "suffix": "",
+   "label": "User",
+   "channel": 3,
+   "templates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "suffix": "f",
+   "label": "Factory",
+   "channel": 9,
+   "templates": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ ],
+ "grid": [
+  9,
+  8
+ ],
+ "controls": [
+  {
+   "base": "A1",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    13
+   ],
+   "cell": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "led": 0,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A2",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    14
+   ],
+   "cell": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "led": 1,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A3",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    15
+   ],
+   "cell": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "led": 2,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A4",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    16
+   ],
+   "cell": [
+    4,
+    1,
+    1,
+    1
+   ],
+   "led": 3,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A5",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    17
+   ],
+   "cell": [
+    5,
+    1,
+    1,
+    1
+   ],
+   "led": 4,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A6",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    18
+   ],
+   "cell": [
+    6,
+    1,
+    1,
+    1
+   ],
+   "led": 5,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A7",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    19
+   ],
+   "cell": [
+    7,
+    1,
+    1,
+    1
+   ],
+   "led": 6,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "A8",
+   "kind": "knob",
+   "group": "Knobs A",
+   "msg": [
+    "cc",
+    20
+   ],
+   "cell": [
+    8,
+    1,
+    1,
+    1
+   ],
+   "led": 7,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B1",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    29
+   ],
+   "cell": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "led": 8,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B2",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    30
+   ],
+   "cell": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "led": 9,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B3",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    31
+   ],
+   "cell": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "led": 10,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B4",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    32
+   ],
+   "cell": [
+    4,
+    2,
+    1,
+    1
+   ],
+   "led": 11,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B5",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    33
+   ],
+   "cell": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "led": 12,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B6",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    34
+   ],
+   "cell": [
+    6,
+    2,
+    1,
+    1
+   ],
+   "led": 13,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B7",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    35
+   ],
+   "cell": [
+    7,
+    2,
+    1,
+    1
+   ],
+   "led": 14,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "B8",
+   "kind": "knob",
+   "group": "Knobs B",
+   "msg": [
+    "cc",
+    36
+   ],
+   "cell": [
+    8,
+    2,
+    1,
+    1
+   ],
+   "led": 15,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P1",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    49
+   ],
+   "cell": [
+    1,
+    3,
+    1,
+    1
+   ],
+   "led": 16,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P2",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    50
+   ],
+   "cell": [
+    2,
+    3,
+    1,
+    1
+   ],
+   "led": 17,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P3",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    51
+   ],
+   "cell": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "led": 18,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P4",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    52
+   ],
+   "cell": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "led": 19,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P5",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    53
+   ],
+   "cell": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "led": 20,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P6",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    54
+   ],
+   "cell": [
+    6,
+    3,
+    1,
+    1
+   ],
+   "led": 21,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P7",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    55
+   ],
+   "cell": [
+    7,
+    3,
+    1,
+    1
+   ],
+   "led": 22,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "P8",
+   "kind": "knob",
+   "group": "Knobs P",
+   "msg": [
+    "cc",
+    56
+   ],
+   "cell": [
+    8,
+    3,
+    1,
+    1
+   ],
+   "led": 23,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "S1",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    77
+   ],
+   "cell": [
+    1,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S2",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    78
+   ],
+   "cell": [
+    2,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S3",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    79
+   ],
+   "cell": [
+    3,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S4",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    80
+   ],
+   "cell": [
+    4,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S5",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    81
+   ],
+   "cell": [
+    5,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S6",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    82
+   ],
+   "cell": [
+    6,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S7",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    83
+   ],
+   "cell": [
+    7,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "S8",
+   "kind": "fader",
+   "group": "Faders",
+   "msg": [
+    "cc",
+    84
+   ],
+   "cell": [
+    8,
+    4,
+    1,
+    2
+   ],
+   "led": null
+  },
+  {
+   "base": "TF1",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    41
+   ],
+   "cell": [
+    1,
+    6,
+    1,
+    1
+   ],
+   "led": 24,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF2",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    42
+   ],
+   "cell": [
+    2,
+    6,
+    1,
+    1
+   ],
+   "led": 25,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF3",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    43
+   ],
+   "cell": [
+    3,
+    6,
+    1,
+    1
+   ],
+   "led": 26,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF4",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    44
+   ],
+   "cell": [
+    4,
+    6,
+    1,
+    1
+   ],
+   "led": 27,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF5",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    57
+   ],
+   "cell": [
+    5,
+    6,
+    1,
+    1
+   ],
+   "led": 28,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF6",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    58
+   ],
+   "cell": [
+    6,
+    6,
+    1,
+    1
+   ],
+   "led": 29,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF7",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    59
+   ],
+   "cell": [
+    7,
+    6,
+    1,
+    1
+   ],
+   "led": 30,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TF8",
+   "kind": "button",
+   "group": "Buttons TF (top)",
+   "msg": [
+    "note",
+    60
+   ],
+   "cell": [
+    8,
+    6,
+    1,
+    1
+   ],
+   "led": 31,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC1",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    73
+   ],
+   "cell": [
+    1,
+    7,
+    1,
+    1
+   ],
+   "led": 32,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC2",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    74
+   ],
+   "cell": [
+    2,
+    7,
+    1,
+    1
+   ],
+   "led": 33,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC3",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    75
+   ],
+   "cell": [
+    3,
+    7,
+    1,
+    1
+   ],
+   "led": 34,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC4",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    76
+   ],
+   "cell": [
+    4,
+    7,
+    1,
+    1
+   ],
+   "led": 35,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC5",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    89
+   ],
+   "cell": [
+    5,
+    7,
+    1,
+    1
+   ],
+   "led": 36,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC6",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    90
+   ],
+   "cell": [
+    6,
+    7,
+    1,
+    1
+   ],
+   "led": 37,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC7",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    91
+   ],
+   "cell": [
+    7,
+    7,
+    1,
+    1
+   ],
+   "led": 38,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "TC8",
+   "kind": "button",
+   "group": "Buttons TC (bottom)",
+   "msg": [
+    "note",
+    92
+   ],
+   "cell": [
+    8,
+    7,
+    1,
+    1
+   ],
+   "led": 39,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "Up",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "cc",
+    104
+   ],
+   "cell": [
+    9,
+    1,
+    1,
+    1
+   ],
+   "led": 44,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "Down",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "cc",
+    105
+   ],
+   "cell": [
+    9,
+    2,
+    1,
+    1
+   ],
+   "led": 45,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "Left",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "cc",
+    106
+   ],
+   "cell": [
+    9,
+    3,
+    1,
+    1
+   ],
+   "led": 46,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "Right",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "cc",
+    107
+   ],
+   "cell": [
+    9,
+    4,
+    1,
+    1
+   ],
+   "led": 47,
+   "ledcolors": "rg"
+  },
+  {
+   "base": "Device",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "note",
+    105
+   ],
+   "cell": [
+    9,
+    5,
+    1,
+    1
+   ],
+   "led": 40,
+   "ledcolors": "yellow"
+  },
+  {
+   "base": "Mute",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "note",
+    106
+   ],
+   "cell": [
+    9,
+    6,
+    1,
+    1
+   ],
+   "led": 41,
+   "ledcolors": "yellow"
+  },
+  {
+   "base": "Solo",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "note",
+    107
+   ],
+   "cell": [
+    9,
+    7,
+    1,
+    1
+   ],
+   "led": 42,
+   "ledcolors": "yellow"
+  },
+  {
+   "base": "RecordArm",
+   "kind": "button",
+   "group": "Side buttons",
+   "msg": [
+    "note",
+    108
+   ],
+   "cell": [
+    9,
+    8,
+    1,
+    1
+   ],
+   "led": 43,
+   "ledcolors": "yellow"
+  }
+ ],
+ "led": {
+  "driver": "lcxl_sysex"
+ },
+ "learn": "RecordArm",
+ "modifier": "Device",
+ "template_sysex": true,
+ "cues": {
+  "scene": [
+   "TF3",
+   "TF4",
+   "TC3",
+   "TC4"
+  ],
+  "effect": [
+   "TF5",
+   "TF6",
+   "TF7",
+   "TF8",
+   "TC5",
+   "TC6",
+   "TC7",
+   "TC8"
+  ]
+ },
+ "device_comp": null,
+ "tips": {
+  "learn": "Record Arm",
+  "modifier": "Device",
+  "panic": "hold Record Arm 2 s"
+ }
+}
