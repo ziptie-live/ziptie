@@ -1,0 +1,6 @@
+# the buyer's own files (ARCHITECTURE §3.8)
+/user/*
+!/user/.gitkeep
+# the release ZIPs (tools/release/package.py writes them here; uploaded, never committed)
+/*.zip
+/*.zip.sha256

@@ -13,19 +13,43 @@ later as its own pack.
 **Get the files** (once per computer):
 1. After the purchase (or the free trial) open the order email and press **Access purchase**: that is your Polar
    customer portal. Your licence key is there (and in the email); the trial gets a key too, valid 14 days.
-2. In the portal, download `ziptie-<pack>-<version>.zip` (every release is listed: take the newest, unless your year
-   of updates is over, §5). Unzip it into a folder that stays (for example `Documents/ziptie`, not Downloads). The
-   ZIP holds only what your pack includes.
+2. In the portal, download `ziptie_<version>.zip` (every release is listed: take the newest, unless your year of
+   updates is over, §5). Unzip it and move the `ziptie` folder where it stays (for example `Documents`, not
+   Downloads). The ZIP holds only what your pack includes.
+
+**The ziptie folder** = the program, with ONE folder of yours inside:
+```
+ziptie/          the program (core.tox, the parts, defaults/, docs). An update replaces everything here but user/.
+  user/          YOUR files (empty in the ZIP, never in any ZIP):
+    shows/<project name>/   the show of each project: MIDI maps, layouts, cues, rig, looks, show saves
+    default/                YOUR defaults: what a new project starts with (Setup › Defaults, below)
+    library/                your fixture types + downloaded fixtures (every project)
+    controllers/            the controllers you made, one .tox each (every project: MIDI › + Add)
+    unsaved/                shows of projects not saved yet
+```
+Your .toe projects can be anywhere. Core › Setup has the folders (empty = the ones above): **Project folder** (the
+program), **User folder**, **Library folder**: set one only to keep that data somewhere else (another disk, a cloud
+folder).
+
+**Defaults**: a new project starts with the defaults: the MIDI maps of the shipped controllers, the page layouts
+(and with Lights, an empty rig). The program's `defaults/` holds ours (**Factory**: an update may improve them);
+yours in `user/default/` win over them (**Yours**: an update never touches them). **Setup › Defaults** (its own tab,
+apart from the show) lists them piece by piece: the screen layouts & pages and each controller's MIDI map. **Save** =
+this project's becomes your default (every new project starts with it; your previous one goes to
+`user/default/backup/`). **Load** = your default (else ours) replaces this project's (a MIDI map: Default becomes the
+map in use, your maps keep their links; layouts: the old file goes to the show's `backup/`). **Load factory** = ours replaces this project's; yours
+is KEPT (Load brings it back).
 
 **A new project** (anywhere on the disk, nothing is copied into it):
 1. Make a new TouchDesigner project and save it where you want it.
-2. Drag **`core/core.tox`** from the ziptie folder into `/project1`. Core finds the ziptie folder from where you
-   dragged it. Only if it can't (Core loaded another way) does it ask with a folder dialog; the answer is saved in
-   the project (Core par `Repofolder`). Moved the folder later? Drag `core.tox` in again, or set `Repofolder`.
+2. Drag **`ziptie/core/core.tox`** into `/project1`. Core finds the ziptie folder from where you dragged it. Only if
+   it can't (Core loaded another way) does it ask with a folder dialog; the answer is saved in the project (Core par
+   **Project folder**). Moved the folder later? Drag `core.tox` in again, or set Project folder.
 3. Open the page: pulse the `core` par **Openui** (TouchDesigner window) or open http://localhost:9980 in a browser,
    and activate your key (below). **Core then adds the parts your licence includes** (AV, MIDI) by itself, in a
    second or two. Don't want one (e.g. MIDI)? Setup › Show › **Parts** › Remove (click twice); Add brings it back.
-4. Save the project (Cmd+S / Ctrl+S). Until it is saved its show data sits in a temporary folder and the page says so.
+4. Save the project (Cmd+S / Ctrl+S). Its show is `user/shows/<project name>`; until the project is saved it sits in
+   `user/unsaved/` and the page says so.
 
 **Activate your key**: the page shows the licence screen until a key is active. Paste the key → **Activate** (needs
 the internet once). One key covers 2 computers; every project on a computer uses it.
@@ -41,13 +65,19 @@ the internet once). One key covers 2 computers; every project on a computer uses
 **Fill the project**:
 - **Demo**: Setup › Show › Parts › **Add demo content**: example scenes and effects go into your `scenes` and
   `effects` folders (names you already have are kept).
-- **From another project of yours**: Setup › Show › **Import from…** → that project's show folder → tick what to
-  copy (MIDI maps, presets, layouts, snapshots). What it replaces is kept in `backup/`.
+- **From another project of yours**: Setup › Show › **Import** › **Choose show…** → pick one of your shows (newest first; **Other
+  folder…** for one elsewhere) → it lists what THAT show has, one row each: screen layouts & pages (its pages named),
+  the MIDI map of each controller, the cue list, each show file (with LIGHTS: rig, light presets). Each row says
+  *different* / *not in this show* / *same as this show*. Tick what to bring (same rows, and maps of a controller this
+  project doesn't have, can't be ticked: your own controllers live in the project, add them first). What it replaces
+  is kept in `backup/`.
 - **Controllers**: plug in, switch them ON in the MIDI window, then map (§3).
 
-**Updates**: download the new ZIP from the portal and replace the folder's contents (same place, so your projects
-keep finding it), but **keep `lights/library/local/`**: your own fixture types and downloaded fixtures live there. Every project gets the new code the next time it opens. Check your show before a gig; never update
-right before one.
+**Updates**: download the new ZIP from the portal and unzip it. Move your `user/` folder from the old `ziptie/` into
+the new one (replacing its empty `user/`), then put the new `ziptie/` where the old one was: same place, so your
+projects keep finding it. (Installed with git? `git pull`: it never touches `user/`.) Every project gets the new code
+the next time it opens. To go back, keep the old folder renamed (e.g. `ziptie-1.0.0`) until you trust the new one.
+Check your show before a gig; never update right before one.
 
 ## 1. How it fits together
 ```
@@ -62,17 +92,20 @@ TouchDesigner project (any folder; the parts load their code from the ziptie fol
 - **Parts never talk to each other**: each one publishes *actions* (buttons: GO, CUT, blackout…) and *targets*
   (values: T-bars, master, every custom par of your scenes) to Core. A controller, the page and the search box all
   reach them the same way, through the same safety checks (lock, panic).
-- **Show data lives in the show folder**, not in the product: `shows/<project name>/` next to your .toe (Core par
-  `Showfolder`). It holds the MIDI maps (`midi/<controller>/`), screen layouts (`core/layouts.json`), show files
+- **Show data lives in the show folder**, not in the product: `user/shows/<project name>/` in your ziptie folder
+  (Core par `Showfolder`, relative to `user/`). Two projects with the same name share a show: rename one. It holds the MIDI maps (`midi/<controller>/`), screen layouts (`core/layouts.json`), show files
   (`*.json`) and `cache/` (recovery, thumbnails, logs; safe to delete when TD is closed).
-  Setup › Show › Show folder › **Change…** points the project at another folder: an empty folder becomes a new show, a
-  folder with files is that show. One project = one show folder (to reuse, Import from… instead of sharing).
+  One project = one show folder, always automatic (Save As moves it along). To reuse another show's things: Import from….
 - Ports used on this computer: 9980 (the page), 9985 (AV), 9981 (MIDI).
 
 ## 2. Playing a show
-**The page** (TD window or http://localhost:9980). The top bar has the screens: **Perform** (what you play),
-**MIDI** (the mapping window) and **Setup** (tabs Visuals, MIDI, Controllers, Outputs, Show). Right side: Blackout,
-Panic, Lock and **More** (Search, Edit layout, Show files, Look, Fullscreen, Close window, Shortcuts). **Close window**
+**The page** (TD window or http://localhost:9980). The top bar has the screens: **AV** (what you play;
+**Perform** instead when LIGHTS is there too: AV and Lights side by side), **MIDI** (the mapping window) and **Setup** (tabs Visuals, Controllers, Outputs, Show). Right side: Blackout,
+Panic, Lock and **More** (Search, Edit layout, Pages, Show files, Look, Fullscreen, Close window, Shortcuts).
+**Pages** (More › Pages…): every page sits in the top bar or in Setup. Per page: rename (type), ↑ ↓ (order), **→ Setup**
+/ **→ Top bar** (Show stays in Setup), **Delete** (your pages, click twice). **+ New page** makes an empty page of
+yours in the top bar and opens Edit layout: add the panels you want. **Reset pages** = the built-in pages as shipped
+(yours stay). Pages are saved with the show; Defaults › **Screen layouts & pages** makes them what new projects start with. **Close window**
 (also the `core` par **Closeui**) closes TouchDesigner's ziptie window, even in fullscreen; **Openui** brings it back.
 **One screen only** (a laptop): Fullscreen covers TouchDesigner's editor. To go back and forth, leave Fullscreen off
 and make the ziptie window big (double-click its title bar). Then on macOS: **Cmd-`** switches between TouchDesigner's
@@ -87,7 +120,7 @@ an application, switch to a Space with open windows" and "Automatically rearrang
 - **Add content by dropping a .tox** from the Finder on TouchDesigner's window: on the **Scenes** panel it goes into
   the scenes folder, on **Effects** into the effects folder, under the ones already there (a short hitch while it loads: not during a show).
 - **Find**: press **/** to jump to the scene search, type, **Enter** cues the first match. **Auto / S / M / L** in a
-  bank's header sets its tile size on that screen (Perform and Setup › Visuals each keep their own; Setup starts on
+  bank's header sets its tile size on that screen (AV and Setup › Visuals each keep their own; Setup starts on
   Auto, the tiles fill the panel). **MIDI page 1/2** next to the title = which tiles the controller's buttons reach now. Right-click a tile › **Colour tag** marks it with a colour.
 - **Program**: **Guides** in its caption draws a safe area, thirds or a centre cross on the page (never in the output).
   The top bar's ON AIR shows the time since the last take. **Recent takes** (add it in Edit layout) lists the last 8
@@ -151,7 +184,7 @@ message and nothing changes. The version you run: Setup › Show › Version (or
 
 **Layouts**: drag any seam between panels at any time (it snaps lightly to proportions and to other seams in line;
 Alt = no snapping). More › Edit layout changes the panels of
-the screen you are on (move, add, remove) and lists its **Layouts**: the built-in ones (Perform: Pictures left, Mixer,
+the screen you are on (move, add, remove) and lists its **Layouts**: the built-in ones (AV: Pictures left, Mixer,
 Big banks) and your own (name + Save; ✕ deletes), saved with the show. **Reset screen** goes back to the default. **Look** sets theme, two accents (12 colours or your own: **+**): **Accent 1** = the UI and PROGRAM (PGM), **Accent 2** = PREVIEW (PVW) and UI size
 (Auto fits the window). **Cook times** puts each scene / effect's cost (ms per frame) on its tile on the playing
 screens too (off: only when one gets heavy; always on Setup). Only program and preview cook: an idle tile shows its
@@ -159,10 +192,11 @@ last measured cost, dimmed. The number is the bigger of CPU and GPU time (they r
 
 ## 3. MIDI controllers
 **Switch it on**: plug the controller in, open the **MIDI** screen and switch its chip **ON**. The computer keyboard
-is on by default; hardware starts off. A new show maps **nothing**.
+is on by default; hardware starts off. A new show starts with the default maps (§0 Defaults).
 
-**The shipped map**: the **Pages** panel (MIDI screen) › **Maps** › **Default** loads the controller's map (one page, Page 1; when the
-controller already has links it asks first: click again; your map is kept and Undo brings it back):
+**The shipped map**: the **Pages** panel (MIDI screen) › **Maps** › **Default** = the controller's default map (yours
+from `user/default` if you saved one, else ours; one page, Page 1). Default is read-only: change a link on it and a
+map of yours, **Map 1**, is made with your change (Default stays as it is):
 - **Launch Control XL MK2**: knob rows free (Learn them to your scenes' parameters), sliders = scene T-bar, effect
   T-bar, master; track focus buttons = cue scenes 1-8, track control buttons = AUTO, CUT, effect AUTO / CUT, freeze, FTB,
   blackout; ◀ ▶ / ▲ ▼ = scene / effect pages.
@@ -179,7 +213,7 @@ controller already has links it asks first: click again; your map is kept and Un
   and the selected control's range (Min / Max, curve, invert). **Chain** learns several controls in a row. Esc ends.
   The move that links a control already drives it: the value follows the way you move, scaled so knob and value meet
   at the latest at the end you are turning toward (no jump, no dead zone); from there it follows 1:1.
-- **From TouchDesigner**: **From TD** in the MIDI links panel (Perform) (or the MIDI screen's **Learn from TD**), then change
+- **From TouchDesigner**: **From TD** in the MIDI links panel (AV) (or the MIDI screen's **Learn from TD**), then change
   a custom par in TouchDesigner's own parameter window (select its COMP first), then move a knob: mapped.
 - **MIDI screen**: **Browse** lists what can be linked (scenes, effects, Core…); click one and **To link** shows its
   actions and parameters, each with **Learn** (then move a control on any controller: linked on that controller's
@@ -199,13 +233,15 @@ controller already has links it asks first: click again; your map is kept and Un
 
 **Pages**: a controller can have up to 8 pages, each with its own links, and you name them (a new map has one,
 **Page 1**). The **Pages** panel (MIDI screen) shows every controller with its page buttons; pick a controller, then
-a page tab: rename, move (◀ ▶), delete or **+ Page**; below, its **Maps** (Default, your saved maps: one click loads;
-a name + **Save** keeps the current one). On the controller, a button mapped to **page**
+a page tab: rename, move (◀ ▶), delete or **+ Page**; below, its **Maps** (Default, your maps, **+ New**). On the controller, a button mapped to **page**
 goes to the next page (APC Device, LCXL Mute, keyboard R; pages where nothing works are skipped), `page.prev` to the
 one before (e.g. Shift + the page button), `page.1`… to a given page. Shift + a control uses its Shift link on every
 page (e.g. pad = take the effect, Shift + pad = cue it), on any controller with a Shift button set.
-**Maps**: a controller's map (every page) is saved by itself in the show folder; the **Pages** panel keeps named
-versions per controller (**Save**, click a chip to load, asks first when it would replace links). Renamed a
+**Maps**: one map per controller is always highlighted: the one in use (every page). **Default** is read-only (a
+change makes **Map N**). **Your maps** keep every change at once: click another map to switch, nothing is lost, no
+question. **+ New** = an empty map; double-click a map to rename it; ✕ twice deletes it (kept in the show's
+`backup/`). Undo brings back the links and the map that was in use. Your default for new projects: Setup ›
+**Defaults** › Save (from the map in use). Renamed a
 scene or a par? **Check** (MIDI screen) lists the rows that point nowhere and offers the likely new name in one click.
 
 **Your own controller** (Setup › Controllers). The LCXL MK2, APC Mini MK1, LPD8 MK2 and the computer keyboard come
@@ -238,9 +274,11 @@ layout, LED setup, default map) and **Control** (what you selected).
 list). Inside: **`controls`** (one row per control: kind knob / fader / button / pad / key, channel, message, number,
 LED), its MIDI In with every control named on **`out1`** for your own networks, its **`midiout`** (the LEDs go out
 there) with **`led_state`** (what each LED shows), and the description MIDI reads: `profile` (the full description),
-`names`, `palette`, `default_map` (Default; empty = no Default). It is saved with your .toe; copy the COMP (or save it as a .tox)
-to use it in another project. Edit it in Setup › Controllers; `names` / `palette` / the default maps can be edited
-in TouchDesigner too (MIDI follows). The LEDs light once they are set up (Setup › Controllers › LEDs). A controller from the library becomes one of these when you save it.
+`names`, `palette`. It is saved with your .toe, and Save also puts a copy in `user/controllers/<name>.tox`: in any other project it is in
+MIDI's **+ Add** menu as *<name> (yours)*. The controller is only the hardware (controls, LEDs, colours); what each
+control does is the map (your Default map, or this project's), kept apart. To drop it from that list, delete the .tox.
+Its Default map is `user/default/midi/<name>/map.tsv` (Setup › Controllers › Default map › **Use this project's map as the default**). Edit it in
+Setup › Controllers; `names` / `palette` can be edited in TouchDesigner too (MIDI follows). The LEDs light once they are set up (Setup › Controllers › LEDs). A controller from the library becomes one of these when you save it.
 While you record, a controller of the show on the same port goes quiet, so nothing on air moves. A controller you made
 can be deleted (**✕**, then **Delete?**); a copy is kept as a .tox in the show folder's `backup/controllers/` (drag it
 back into `controllers` to restore it).

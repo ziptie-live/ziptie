@@ -6,7 +6,7 @@
 - Instagram: https://www.instagram.com/_m.code_/
 - GitHub: https://github.com/mcode-visuals
 
-Licence: see [LICENSE](LICENSE) (proprietary beta: commercial use allowed, no changes, no sharing).
+Licence: see [LICENSE](LICENSE) (proprietary: commercial use allowed, no changes, no sharing).
 
 ## Third-party work
 - **Logo wordmark** (`shared/web/wordmark.svg`): outlined from the typeface *Pilowlava* Atome by Anton Moglia &

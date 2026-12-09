@@ -6,7 +6,7 @@ Lines a user can read: Added / Changed / Fixed / **Formats** (show file, MIDI ma
 old files upgrade by themselves, newer ones are refused). An undated section (`— unreleased`) is not on the site yet.
 How to release: `docs/dev/WORKING.md` §7. (Versions before 1.0.0 were development builds: `git log`.)
 
-## 1.0.0 — 2026-12-06 (first release: the AV pack)
+## 1.0.0 — 2026-12-09 (first release: the AV pack)
 - **Added**: **ziptie AV** = Core + AV + MIDI for TouchDesigner 2025 (macOS and Windows). Live visuals improvised
   from MIDI: scenes and effects are TouchDesigner networks you see and edit live, mixed in preview / program with
   T-bar, AUTO, CUT, master and fade to black.
@@ -40,8 +40,21 @@ How to release: `docs/dev/WORKING.md` §7. (Versions before 1.0.0 were developme
 - **Added**: Core's page **Live** and CHOP output **out_live** (beats, beat / bar phase, LFOs, ramps, pulses,
   randoms): the tempo for your own networks.
 - **Added**: your work lives next to ziptie's parts, in the folders they create (`scenes`, `effects`, `modules`,
-  `controllers`) and in the show folder next to your .toe (MIDI maps, layouts, snapshots, show files). ziptie's
-  own parts are locked.
+  `controllers`), and in ONE folder of yours inside the ziptie folder, `user/`: each project's show
+  (`user/shows/<project>`: MIDI maps, layouts, snapshots, show files), your defaults, your fixture library and the
+  controllers you made. ziptie's own parts are locked.
+- **Added**: updates reach every project: put the new ziptie folder where the old one was (keep your `user/`), and each
+  project loads the new version the next time it opens, with your settings kept.
+- **Added**: Setup › **Defaults**: what a new project starts with (screen layouts & pages, a MIDI map per controller):
+  Save this project's as yours, Load, or Load factory (yours is kept).
+- **Added**: More › **Pages…**: every page in the top bar or in Setup, renamed, reordered, or your own new pages.
+- **Added**: Setup › Show › **Import from…**: pick one of your shows and tick what to bring (layouts & pages, MIDI
+  maps, cue list, show files), each marked same / different / new.
+- **Added**: MIDI maps: one map in use per controller; Default is read-only (a change makes your own Map N); your
+  maps keep every change at once, switching loses nothing.
+- **Added**: a controller you make is saved in `user/controllers` too and is in MIDI's **+ Add** menu in every
+  project (its maps stay per project / your default).
+- **Added**: AV mixes at the size of what plays (your scenes / effects): no resolution setting.
 - **Added**: licence by key (Polar): Setup › Show › License: Activate, Check now, Deactivate this computer; 2
   computers per licence, 30 days offline, checked at project start, never during a show. Free 14-day trial key:
   watermark, program at most 1280×720, show files and snapshots not saved.

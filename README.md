@@ -9,10 +9,13 @@ Site, guide and changelog: https://ziptie-live.github.io
   value jumps).
 - **One control page** in a TouchDesigner window or a browser; lock, panic, crash recovery, tap / Ableton Link.
 
-**Install** (step by step: [docs/GUIDE.md](docs/GUIDE.md) §0): keep this folder where it stays (not Downloads), then
-drag `core/core.tox` into any TouchDesigner project. Core asks where this folder is (once), then adds the parts your
-licence includes. Examples: Setup › Show › Parts › **Add demo content**. Updates: download the new ZIP from your
-customer portal and replace this folder's contents (never right before a gig).
+**Install** (step by step: [docs/GUIDE.md](docs/GUIDE.md) §0): move this `ziptie` folder where it stays (for example
+Documents, not Downloads), then drag `core/core.tox` from it into any TouchDesigner project. Core adds the parts your
+licence includes. Examples: Setup › Show › Parts › **Add demo content**. **Your files** live in `user/` inside this
+folder: shows (each project's MIDI maps, layouts, cues, rig), `default/` (what new projects start with: Setup › Show ›
+**Save as default…**) and the fixture library. **Updates** (never right before a gig): unzip the new version, move
+your `user/` folder into the new `ziptie` folder (replacing its empty one), then delete the old folder. With git:
+`git pull` (your `user/` is never touched).
 
 **Licence**: the AV pack (Core + AV + MIDI) or a free 14-day trial key (watermark and limits). Activate in Setup ›
 Show › License. Your keys: https://polar.sh/mcode/portal . Terms: [LICENSE](LICENSE). Credits and trademarks:
